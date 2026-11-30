@@ -19,4 +19,9 @@ install(DIRECTORY models/
 install(DIRECTORY urdf/
   DESTINATION share/${PROJECT_NAME}/urdf)
 
+if(BUILD_TESTING)
+  find_package(ament_cmake_pytest REQUIRED)
+  ament_add_pytest_test(imu_mount test/test_imu_mount.py)
+endif()
+
 ament_package()

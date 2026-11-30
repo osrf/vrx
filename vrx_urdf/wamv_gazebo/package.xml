@@ -16,6 +16,11 @@
   <depend>wamv_description</depend>
   <depend>xacro</depend>
 
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>ament_index_python</test_depend>
+  <test_depend>gz_tools_vendor</test_depend>
+  <test_depend>sdformat_vendor</test_depend>
+
   <export>
     <build_type>ament_cmake</build_type>
   </export>
